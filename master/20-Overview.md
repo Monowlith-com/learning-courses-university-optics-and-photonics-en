@@ -1,31 +1,34 @@
 ---
-document_id: "university_optics_and_photonics_en:_index"
-series_id: "university_optics_and_photonics_en:_index"
+document_id: university_optics_and_photonics_en:_index
+series_id: university_optics_and_photonics_en:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-12-02"
-updated: "2026-12-02"
-title: "University · Optics and Photonics"
-author: "Stephan Kühn"
-document_type: "Course overview"
-project_name: "Learning Courses"
-course: "Optics and Photonics"
-language: "en"
-group: "Course material"
-study_level: "Bachelor foundations"
-study_role: "Course support"
-categories: ["Education/Learning Courses", "University/Optics and Photonics"]
-keywords: ["Optics and Photonics"]
-website: "https://monowlith.com"
-github: "https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-12-02'
+updated: '2026-12-03'
+title: University · Optics and Photonics
+author: Stephan Kühn
+document_type: Course overview
+project_name: Learning Courses
+course: Optics and Photonics
+language: en
+group: Course material
+study_level: Bachelor foundations
+study_role: Course support
+categories:
+- Education/Learning Courses
+- University/Optics and Photonics
+keywords:
+- Optics and Photonics
+website: https://monowlith.com
+github: https://github.com/Monowlith-com/learning-courses-university-optics-and-photonics-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – University · Optics and Photonics {#kurseinstieg}
 
 ## Purpose and entry {#S1}
 
-This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Foundations of physics, trigonometry, complex numbers and calculus. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 8 modules containing 16 lessons are provided. The course confers no university degree.
+This compact bilingual self-study course is intended for students and prospective students at introductory university level. Prerequisites: Foundations of physics, trigonometry, complex numbers and calculus. Learning aims are to explain core models, work through examples independently and test conclusions against assumptions. 9 modules containing 18 lessons are provided. The course confers no university degree.
 
 ## Modules and lessons {#S2}
 
@@ -84,6 +87,11 @@ Focus: Second harmonic generation, group delay, Resolution, uncertainty budget.
 
 - [M8-L1 – Nonlinear optics and ultrashort pulses](30-M08-L01.md)
 - [M8-L2 – Optical measurement chain, image quality and uncertainty](30-M08-L02.md)
+
+### M9 – Extension: Optical imaging systems {#M9}
+
+- [M9-L1 – Lens systems and ray matrices](30-M09-L01.md)
+- [M9-L2 – Aberrations and apertures](30-M09-L02.md)
 
 ## Course support {#S3}
 
